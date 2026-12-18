@@ -5,7 +5,7 @@
  */
 
 #ifndef CORE_AUTH_TOKEN_ACCESS_TOKEN_H
-#define CORE_AUTH_ACCESS_TOKEN_H
+#define CORE_AUTH_TOKEN_ACCESS_TOKEN_H // <MS> Match the include guard for GCC 15.
 
 #include <Arduino.h>
 #include "./core/Auth/UserAuth.h"
