@@ -7,9 +7,9 @@
 #undef FIREBASE_CLIENT_VERSION
 #endif
 
-#define FIREBASE_CLIENT_VERSION "2.2.13"
-// <MS>
-#define MS_FIREBASE_CLIENT_VERSION_INT 2002013
+#define FIREBASE_CLIENT_VERSION "2.2.14"
+// <MS> Keep the fork version in sync with the version check in ms_Firebase.
+#define MS_FIREBASE_CLIENT_VERSION_INT 2002014
 
 #ifndef FIREBASE_CORE_IDLE_DELAY
 #define FIREBASE_CORE_IDLE_DELAY 0
